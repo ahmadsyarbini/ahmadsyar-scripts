@@ -31,7 +31,9 @@ winget install -e -h --source=winget --id=anatawa12.ALCOM
 winget install -e -h --source=winget --id=AnInsomniacy.Rayburst
 winget install -e -h --source=winget --id=AntibodySoftware.WizTree
 winget install -e -h --source=winget --id=AntSoftware.AntRenamer
+winget install -e -h --source=winget --id=ArtCraft.FilmCraft
 winget install -e -h --source=winget --id=ArtCraft.PdfCraft
+winget install -e -h --source=winget --id=ArtCraft.PhotoCraft
 winget install -e -h --source=winget --id=ArtCraft.VectorCraft
 winget install -e -h --source=winget --id=Audacity.Audacity
 winget install -e -h --source=winget --id=ch.LosslessCut
@@ -101,6 +103,8 @@ winget install -e -h --source=winget --id=abbodi1406.vcredist
 winget install -e -h --source=winget --id=AnInsomniacy.Rayburst
 winget install -e -h --source=winget --id=AntibodySoftware.WizTree
 winget install -e -h --source=winget --id=AntSoftware.AntRenamer
+winget install -e -h --source=winget --id=ArtCraft.PdfCraft
+winget install -e -h --source=winget --id=ArtCraft.PhotoCraft
 winget install -e -h --source=winget --id=CodecGuide.K-LiteCodecPack.Standard
 winget install -e -h --source=winget --id=CrystalDewWorld.CrystalDiskInfo
 winget install -e -h --source=winget --id=CrystalDewWorld.CrystalDiskMark
