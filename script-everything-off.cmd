@@ -47,6 +47,9 @@ sc config "XboxGipSvc" start= demand
 sc config "XboxNetApiSvc" start= demand
 sc delete "logi_lamparray_service"
 schtasks.exe /Change /TN "klcp_update" /Disable
+schtasks.exe /Change /TN "PlatformExperiencesHelper_Daily" /Disable
+schtasks.exe /Change /TN "PlatformExperiencesHelper_Metrics" /Disable
+schtasks.exe /Change /TN "PlatformExperiencesHelper_OnUnlock" /Disable
 schtasks.exe /Change /TN "SamsungMagician" /Disable
 soundvolumeview /SetVolume "ATR USB microphone\Device\Microphone\Capture" 90
 soundvolumeview /SetVolume "ATR USB microphone\Device\Speakers\Render" 50
@@ -58,6 +61,7 @@ taskkill /IM "CrossDeviceResume.exe" /T /F
 taskkill /IM "DefenderSessionHelper.exe" /T /F
 taskkill /IM "nvcontainer.exe" /T /F
 taskkill /IM "NVIDIA App.exe" /T /F
+taskkill /IM "platform_experience_helper.exe" /T /F
 taskkill /IM "smartscreen.exe" /T /F
 taskkill /IM "TabTip.exe" /T /F
 taskkill /IM "WebDriver.exe" /T /F
